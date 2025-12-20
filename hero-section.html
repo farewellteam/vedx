@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hero Section</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome -->
+  <script>
+    window.FontAwesomeConfig = {
+      autoReplaceSvg: 'nest',
+    };
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Roboto:wght@100;300;400;500;700;900&family=Open+Sans:wght@300;400;500;600;700;800&family=Lato:wght@100;300;400;700;900&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Raleway:wght@100;200;300;400;500;600;700;800;900&family=Nunito:wght@200;300;400;500;600;700;800;900&family=Ubuntu:wght@300;400;500;700&family=Playfair+Display:wght@400;500;600;700;800;900&family=Merriweather:wght@300;400;700;900&family=PT+Sans:wght@400;700&family=Oswald:wght@200;300;400;500;600;700&family=Mukta:wght@200;300;400;500;600;700;800&family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&family=Roboto+Mono:wght@100;200;300;400;500;600;700&family=Source+Code+Pro:wght@200;300;400;500;600;700;800;900&family=IBM+Plex+Mono:wght@100;200;300;400;500;600;700&family=JetBrains+Mono:wght@100;200;300;400;500;600;700;800&family=Fira+Code:wght@300;400;500;600;700&family=Inconsolata:wght@200;300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&family=Ubuntu+Mono:wght@400;700&display=swap">
+  
+  <style>
+    * {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+    }
+    
+    .h-screen {
+      height: 100vh;
+    }
+    
+    .min-h-screen {
+      min-height: 100vh;
+    }
+    
+    .fa, .fas, .far, .fal, .fab {
+      font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands" !important;
+    }
+  </style>
+</head>
+<body class="min-h-screen m-0 p-0 bg-white">
+  <!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEDX | The Future of Learning</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        background: '#030014',
+                        surface: '#0F1121',
+                        primary: '#5B4DFF',
+                        secondary: '#00D9FF',
+                        accent: '#FF2E93',
+                    },
+                    backgroundImage: {
+                        'hero-glow': 'radial-gradient(circle at 50% 0%, rgba(91, 77, 255, 0.15) 0%, rgba(3, 0, 20, 0) 50%)',
+                        'card-gradient': 'linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.00) 100%)',
+                        'btn-gradient': 'linear-gradient(90deg, #5B4DFF 0%, #8F4DFF 100%)',
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'shimmer': 'shimmer 2.5s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-1000px 0' },
+                            '100%': { backgroundPosition: '1000px 0' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #030014;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1f2937;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #374151;
+        }
+
+        /* Glassmorphism Utilities */
+        .glass {
+            background: rgba(15, 17, 33, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .glass-card {
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Text Gradients */
+        .text-gradient {
+            background: linear-gradient(to right, #fff, #a5b4fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .text-gradient-primary {
+            background: linear-gradient(135deg, #5B4DFF 0%, #00D9FF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Grid Background Pattern */
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-white antialiased selection:bg-primary selection:text-white overflow-x-hidden">
+
+    <!-- Header -->
+    <header id="header-main" class="fixed top-0 w-full z-50 transition-all duration-300">
+        <div class="absolute inset-0 glass border-b border-white/5"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-2 cursor-pointer group">
+                    <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-bold text-xl shadow-[0_0_15px_rgba(91,77,255,0.5)] group-hover:shadow-[0_0_25px_rgba(91,77,255,0.8)] transition-all duration-300">
+                        V
+                    </div>
+                    <span class="font-display font-bold text-xl tracking-tight">VEDX</span>
+                </div>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#section-features" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Platform</a>
+                    <a href="#section-catalog" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Content</a>
+                    <a href="#section-testimonials" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Success Stories</a>
+                    <a href="#section-pricing" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Pricing</a>
+                </nav>
+
+                <!-- Actions -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="#" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Log in</a>
+                    <button class="group relative px-6 py-2.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 transition-all duration-300 overflow-hidden">
+                        <div class="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:animate-shimmer"></div>
+                        <span class="relative text-sm font-semibold text-white">Book Demo</span>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2 text-gray-300 hover:text-white">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="section-hero" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <!-- Background Effects -->
+        <div class="absolute inset-0 bg-background z-0">
+            <!-- Simulated Video Background with Image & Overlay -->
+            <div class="absolute inset-0 opacity-40 mix-blend-overlay">
+                <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1600" 
+                     alt="VR Background" 
+                     class="w-full h-full object-cover scale-110 animate-pulse-slow" 
+                     style="animation-duration: 10s;">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-b from-background via-background/90 to-background"></div>
+            <div class="absolute inset-0 bg-grid opacity-30"></div>
+            <!-- Top Spotlight -->
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-primary/20 blur-[120px] rounded-full pointer-events-none"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center">
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 backdrop-blur-sm mb-8 animate-float">
+                <span class="flex h-2 w-2 rounded-full bg-green-400 shadow-[0_0_10px_rgba(74,222,128,0.5)]"></span>
+                <span class="text-xs font-medium text-gray-300 tracking-wide uppercase">Now Available for K-12 & Higher Ed</span>
+            </div>
+
+            <!-- Headline -->
+            <h1 class="font-display font-bold text-5xl md:text-7xl lg:text-8xl tracking-tight mb-6 leading-[1.1]">
+                The Future of Learning, <br>
+                <span class="text-gradient-primary relative inline-block">
+                    Fully Managed
+                    <svg class="absolute w-full h-3 -bottom-1 left-0 text-primary opacity-50" viewBox="0 0 200 9" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.00025 6.99997C25.7501 2.49994 132.5 -3.50004 198 6.49997" stroke="currentColor" stroke-width="3"/></svg>
+                </span>
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Bridge the gap between technology and the classroom. We handle the hardware, content, and logistics so you can focus on inspiring the next generation.
+            </p>
+
+            <!-- CTAs -->
+            <div class="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
+                <button class="w-full sm:w-auto px-8 py-4 rounded-xl bg-btn-gradient text-white font-semibold shadow-[0_0_30px_rgba(91,77,255,0.4)] hover:shadow-[0_0_50px_rgba(91,77,255,0.6)] hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2">
+                    Book a Strategy Session
+                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                </button>
+                <button class="w-full sm:w-auto px-8 py-4 rounded-xl bg-white/5 border border-white/10 text-white font-semibold hover:bg-white/10 hover:border-white/20 transition-all duration-300 flex items-center justify-center gap-2 backdrop-blur-sm">
+                    <i class="fa-solid fa-play text-xs"></i>
+                    View Content Catalog
+                </button>
+            </div>
+
+            <!-- Hero Visual / Dashboard Mockup -->
+            <div class="mt-20 relative w-full max-w-5xl mx-auto perspective-1000">
+                <div class="relative rounded-xl border border-white/10 bg-[#0F1121]/80 backdrop-blur-xl shadow-2xl overflow-hidden transform rotate-x-12 hover:rotate-x-0 transition-transform duration-700 ease-out group">
+                    <!-- Mockup Header -->
+                    <div class="h-10 border-b border-white/10 flex items-center px-4 gap-2 bg-white/5">
+                        <div class="flex gap-1.5">
+                            <div class="w-3 h-3 rounded-full bg-red-500/20 border border-red-500/50"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500/20 border border-yellow-500/50"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500/20 border border-green-500/50"></div>
+                        </div>
+                        <div class="mx-auto px-3 py-1 rounded-md bg-black/20 text-[10px] text-gray-500 font-mono">vedx-dashboard.app</div>
+                    </div>
+                    <!-- Mockup Content -->
+                    <div class="p-6 grid grid-cols-12 gap-6">
+                        <!-- Sidebar -->
+                        <div class="col-span-3 space-y-4 border-r border-white/5 pr-4">
+                            <div class="h-8 w-24 bg-white/10 rounded animate-pulse"></div>
+                            <div class="space-y-2">
+                                <div class="h-4 w-full bg-white/5 rounded"></div>
+                                <div class="h-4 w-3/4 bg-white/5 rounded"></div>
+                                <div class="h-4 w-5/6 bg-white/5 rounded"></div>
+                            </div>
+                        </div>
+                        <!-- Main Area -->
+                        <div class="col-span-9 space-y-6">
+                            <div class="flex justify-between items-center">
+                                <div class="h-8 w-48 bg-white/10 rounded"></div>
+                                <div class="h-8 w-8 bg-primary/50 rounded-full"></div>
+                            </div>
+                            <div class="grid grid-cols-3 gap-4">
+                                <div class="h-32 rounded-lg bg-gradient-to-br from-white/5 to-transparent border border-white/5 p-4">
+                                    <div class="w-8 h-8 rounded bg-blue-500/20 mb-2"></div>
+                                    <div class="h-4 w-20 bg-white/10 rounded mb-1"></div>
+                                    <div class="h-3 w-12 bg-white/5 rounded"></div>
+                                </div>
+                                <div class="h-32 rounded-lg bg-gradient-to-br from-white/5 to-transparent border border-white/5 p-4">
+                                    <div class="w-8 h-8 rounded bg-purple-500/20 mb-2"></div>
+                                    <div class="h-4 w-20 bg-white/10 rounded mb-1"></div>
+                                    <div class="h-3 w-12 bg-white/5 rounded"></div>
+                                </div>
+                                <div class="h-32 rounded-lg bg-gradient-to-br from-white/5 to-transparent border border-white/5 p-4">
+                                    <div class="w-8 h-8 rounded bg-green-500/20 mb-2"></div>
+                                    <div class="h-4 w-20 bg-white/10 rounded mb-1"></div>
+                                    <div class="h-3 w-12 bg-white/5 rounded"></div>
+                                </div>
+                            </div>
+                            <!-- Graph Area -->
+                            <div class="h-48 rounded-lg bg-black/20 border border-white/5 relative overflow-hidden">
+                                <svg class="absolute bottom-0 left-0 right-0 h-full w-full" preserveAspectRatio="none">
+                                    <path d="M0 100 Q 200 50 400 80 T 800 40 V 200 H 0 Z" fill="url(#gradient-graph)" opacity="0.3"/>
+                                    <path d="M0 100 Q 200 50 400 80 T 800 40" stroke="#5B4DFF" stroke-width="2" fill="none"/>
+                                    <defs>
+                                        <linearGradient id="gradient-graph" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#5B4DFF"/>
+                                            <stop offset="100%" stop-color="transparent"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Glow behind mockup -->
+                    <div class="absolute -inset-1 bg-gradient-to-r from-primary to-secondary opacity-20 blur-2xl -z-10 group-hover:opacity-30 transition-opacity duration-500"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section id="block-social-proof" class="py-10 border-y border-white/5 bg-black/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-sm text-gray-500 mb-8 font-medium">TRUSTED BY INNOVATIVE INSTITUTIONS WORLDWIDE</p>
+            <div class="flex flex-wrap justify-center items-center gap-12 md:gap-20 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+                <!-- Logos (Font Awesome placeholders for demo) -->
+                <div class="flex items-center gap-2 text-xl font-bold text-white"><i class="fa-brands fa-google text-2xl"></i> Google Edu</div>
+                <div class="flex items-center gap-2 text-xl font-bold text-white"><i class="fa-brands fa-microsoft text-2xl"></i> Microsoft</div>
+                <div class="flex items-center gap-2 text-xl font-bold text-white"><i class="fa-solid fa-university text-2xl"></i> Stanford</div>
+                <div class="flex items-center gap-2 text-xl font-bold text-white"><i class="fa-solid fa-graduation-cap text-2xl"></i> MIT Media Lab</div>
+                <div class="flex items-center gap-2 text-xl font-bold text-white"><i class="fa-brands fa-unity text-2xl"></i> Unity</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid (Bento Style) -->
+    <section id="section-features" class="py-24 relative">
+        <div class="absolute top-1/4 right-0 w-[500px] h-[500px] bg-secondary/10 blur-[120px] rounded-full pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 class="font-display font-bold text-4xl md:text-5xl mb-6">Unmatched Immersion.<br>Zero Friction.</h2>
+                <p class="text-gray-400 text-lg">VEDX is a process, project, and hardware management platform that provides amazing collaboration opportunities for educators and students alike.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1: Large -->
+                <div class="md:col-span-2 glass-card rounded-3xl p-8 md:p-12 relative overflow-hidden group">
+                    <div class="relative z-10">
+                        <div class="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center mb-6 text-primary">
+                            <i class="fa-solid fa-vr-cardboard text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Hardware Logistics</h3>
+                        <p class="text-gray-400 max-w-md">We handle the procurement, shipping, sanitization, and maintenance of VR headsets. Work efficiently with instant access to common actions.</p>
+                    </div>
+                    <div class="absolute right-0 bottom-0 w-1/2 h-full opacity-50 group-hover:opacity-80 transition-opacity duration-500">
+                        <img src="https://images.pexels.com/photos/3761118/pexels-photo-3761118.jpeg?auto=compress&cs=tinysrgb&w=800" class="w-full h-full object-cover mask-image-gradient" style="mask-image: linear-gradient(to left, black, transparent);" alt="VR Hardware">
+                    </div>
+                </div>
+
+                <!-- Card 2: Tall -->
+                <div class="md:col-span-1 glass-card rounded-3xl p-8 relative overflow-hidden group">
+                    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/60 z-0"></div>
+                    <div class="relative z-10 h-full flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-secondary/20 flex items-center justify-center mb-6 text-secondary">
+                                <i class="fa-solid fa-cloud-arrow-down text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">Content Sync</h3>
+                            <p class="text-gray-400 text-sm">Deploy apps to 100+ headsets with one click. Keep track of the bigger picture.</p>
+                        </div>
+                        <div class="mt-8 p-4 rounded-xl bg-white/5 border border-white/10 backdrop-blur-md">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></div>
+                                <span class="text-xs font-mono text-gray-300">Syncing... 98%</span>
+                            </div>
+                            <div class="w-full bg-white/10 rounded-full h-1.5">
+                                <div class="bg-secondary h-1.5 rounded-full" style="width: 98%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Medium -->
+                <div class="md:col-span-1 glass-card rounded-3xl p-8 relative overflow-hidden group">
+                    <div class="w-12 h-12 rounded-xl bg-accent/20 flex items-center justify-center mb-6 text-accent">
+                        <i class="fa-solid fa-users-viewfinder text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Classroom Control</h3>
+                    <p class="text-gray-400 text-sm mb-6">Guide students simultaneously. Pause, play, and direct attention.</p>
+                    <div class="relative h-32 rounded-lg bg-black/40 border border-white/5 overflow-hidden">
+                        <!-- Simulated User Grid -->
+                        <div class="grid grid-cols-4 gap-1 p-2">
+                            <div class="aspect-square rounded bg-white/10"></div>
+                            <div class="aspect-square rounded bg-white/10"></div>
+                            <div class="aspect-square rounded bg-white/10"></div>
+                            <div class="aspect-square rounded bg-white/10"></div>
+                            <div class="aspect-square rounded bg-white/10"></div>
+                            <div class="aspect-square rounded bg-primary/40 border border-primary"></div>
+                            <div class="aspect-square rounded bg-white/10"></div>
+                            <div class="aspect-square rounded bg-white/10"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Large Wide -->
+                <div class="md:col-span-2 glass-card rounded-3xl p-8 md:p-12 relative overflow-hidden flex flex-col md:flex-row items-center gap-8">
+                    <div class="flex-1 relative z-10">
+                        <h3 class="text-2xl font-bold mb-4">Real-time Analytics</h3>
+                        <p class="text-gray-400 mb-6">Track engagement, gaze heatmaps, and learning outcomes in real-time. Export data directly to your LMS.</p>
+                        <a href="#" class="text-primary hover:text-white transition-colors font-medium inline-flex items-center gap-2">
+                            Explore Analytics <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="flex-1 w-full">
+                        <div class="relative rounded-xl bg-[#0F1121] border border-white/10 p-4 shadow-2xl">
+                            <!-- Chart Mockup -->
+                            <div class="flex items-end gap-2 h-32">
+                                <div class="w-full bg-white/5 rounded-t hover:bg-primary/50 transition-colors h-[40%]"></div>
+                                <div class="w-full bg-white/5 rounded-t hover:bg-primary/50 transition-colors h-[70%]"></div>
+                                <div class="w-full bg-white/5 rounded-t hover:bg-primary/50 transition-colors h-[50%]"></div>
+                                <div class="w-full bg-primary rounded-t shadow-[0_0_15px_rgba(91,77,255,0.5)] h-[90%]"></div>
+                                <div class="w-full bg-white/5 rounded-t hover:bg-primary/50 transition-colors h-[60%]"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sync Section (Dark/Immersive) -->
+    <section id="section-sync" class="py-24 bg-surface relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-display font-bold text-4xl md:text-5xl mb-6">Sync with Curriculum.<br><span class="text-gray-500">Both ways.</span></h2>
+                    <p class="text-gray-400 text-lg mb-8">Manage your VR lessons efficiently with VEDX's bidirectional LMS synchronization. Use VEDX as an advanced front-end for Canvas, Blackboard, and Google Classroom.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-lg bg-white/5 flex items-center justify-center flex-shrink-0 border border-white/10">
+                                <i class="fa-solid fa-rotate text-secondary"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-lg">Two-way synchronization</h4>
+                                <p class="text-gray-500 text-sm">Integrate your gradebook instantly. Grades flow back to your LMS automatically.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-lg bg-white/5 flex items-center justify-center flex-shrink-0 border border-white/10">
+                                <i class="fa-solid fa-layer-group text-accent"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-lg">Multiple Curriculums</h4>
+                                <p class="text-gray-500 text-sm">Organize multiple subjects and grade levels for more effective planning.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Visual Representation of Sync -->
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-primary to-secondary blur-[100px] opacity-20"></div>
+                    <div class="relative rounded-2xl bg-[#05050A] border border-white/10 p-1 shadow-2xl">
+                        <div class="rounded-xl overflow-hidden bg-[#0A0A0F]">
+                            <!-- Code/Sync Interface Mockup -->
+                            <div class="flex border-b border-white/5 bg-white/5 p-3 items-center justify-between">
+                                <div class="flex gap-2">
+                                    <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                                    <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                                    <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                                </div>
+                                <div class="text-xs text-gray-500 font-mono">sync_status: active</div>
+                            </div>
+                            <div class="p-6 font-mono text-sm space-y-2">
+                                <div class="flex gap-4 text-gray-500">
+                                    <span>1</span>
+                                    <span class="text-purple-400">import</span> <span class="text-white">Classroom</span> <span class="text-purple-400">from</span> <span class="text-green-400">'@lms/canvas'</span>;
+                                </div>
+                                <div class="flex gap-4 text-gray-500">
+                                    <span>2</span>
+                                </div>
+                                <div class="flex gap-4 text-gray-500">
+                                    <span>3</span>
+                                    <span class="text-purple-400">const</span> <span class="text-blue-400">session</span> = <span class="text-purple-400">await</span> <span class="text-yellow-400">VEDX.init</span>({
+                                </div>
+                                <div class="flex gap-4 text-gray-500">
+                                    <span>4</span>
+                                    <span class="pl-4 text-blue-300">mode:</span> <span class="text-green-400">'immersive'</span>,
+                                </div>
+                                <div class="flex gap-4 text-gray-500">
+                                    <span>5</span>
+                                    <span class="pl-4 text-blue-300">students:</span> <span class="text-orange-400">32</span>,
+                                </div>
+                                <div class="flex gap-4 text-gray-500">
+                                    <span>6</span>
+                                    <span class="pl-4 text-blue-300">content:</span> <span class="text-green-400">'mars_expedition_v2'</span>
+                                </div>
+                                <div class="flex gap-4 text-gray-500">
+                                    <span>7</span>
+                                    });
+                                </div>
+                                <div class="flex gap-4 text-gray-500">
+                                    <span>8</span>
+                                </div>
+                                <div class="flex gap-4 text-gray-500">
+                                    <span>9</span>
+                                    <span class="text-gray-400">// Syncing progress...</span>
+                                </div>
+                                <div class="flex gap-4 text-gray-500 mt-4">
+                                    <span>></span>
+                                    <span class="text-green-400 animate-pulse">Connection established. 32 headsets active.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Catalog Preview -->
+    <section id="section-catalog" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12 flex justify-between items-end">
+            <div>
+                <h2 class="font-display font-bold text-4xl mb-4">World-Class Content</h2>
+                <p class="text-gray-400">Access over 500+ curated educational experiences.</p>
+            </div>
+            <a href="#" class="hidden md:flex items-center gap-2 text-white border-b border-primary pb-1 hover:text-primary transition-colors">
+                View Full Catalog <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <!-- Horizontal Scroll Container -->
+        <div class="flex overflow-x-auto gap-6 px-4 sm:px-6 lg:px-8 pb-8 [&::-webkit-scrollbar]:hidden" style="scrollbar-width: none; -ms-overflow-style: none;">
+            <!-- Card 1 -->
+            <div class="min-w-[300px] md:min-w-[350px] h-[450px] rounded-2xl relative overflow-hidden group cursor-pointer">
+                <img src="https://images.pexels.com/photos/414860/pexels-photo-414860.jpeg?auto=compress&cs=tinysrgb&w=800" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Space">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6 w-full">
+                    <span class="text-xs font-bold text-secondary uppercase tracking-wider mb-2 block">Science • Astronomy</span>
+                    <h3 class="text-2xl font-bold text-white mb-2">Mars Expedition</h3>
+                    <p class="text-gray-300 text-sm line-clamp-2 mb-4">Walk on the surface of the red planet and collect soil samples in this realistic simulation.</p>
+                    <div class="flex items-center gap-2 text-sm text-white/80">
+                        <i class="fa-regular fa-clock"></i> 45 mins
+                        <span class="mx-2">•</span>
+                        <i class="fa-solid fa-user-group"></i> Grades 6-12
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="min-w-[300px] md:min-w-[350px] h-[450px] rounded-2xl relative overflow-hidden group cursor-pointer">
+                <img src="https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg?auto=compress&cs=tinysrgb&w=800" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Architecture">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6 w-full">
+                    <span class="text-xs font-bold text-accent uppercase tracking-wider mb-2 block">History • Art</span>
+                    <h3 class="text-2xl font-bold text-white mb-2">Ancient Rome</h3>
+                    <p class="text-gray-300 text-sm line-clamp-2 mb-4">Rebuild the Colosseum and walk the streets of Rome at the height of the Empire.</p>
+                    <div class="flex items-center gap-2 text-sm text-white/80">
+                        <i class="fa-regular fa-clock"></i> 60 mins
+                        <span class="mx-2">•</span>
+                        <i class="fa-solid fa-user-group"></i> Grades 9-12
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="min-w-[300px] md:min-w-[350px] h-[450px] rounded-2xl relative overflow-hidden group cursor-pointer">
+                <img src="https://images.pexels.com/photos/3758756/pexels-photo-3758756.jpeg?auto=compress&cs=tinysrgb&w=800" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Biology">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6 w-full">
+                    <span class="text-xs font-bold text-green-400 uppercase tracking-wider mb-2 block">Biology • Anatomy</span>
+                    <h3 class="text-2xl font-bold text-white mb-2">Inside the Cell</h3>
+                    <p class="text-gray-300 text-sm line-clamp-2 mb-4">Shrink down to the microscopic level and explore the inner workings of a human cell.</p>
+                    <div class="flex items-center gap-2 text-sm text-white/80">
+                        <i class="fa-regular fa-clock"></i> 30 mins
+                        <span class="mx-2">•</span>
+                        <i class="fa-solid fa-user-group"></i> Grades 8-12
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="min-w-[300px] md:min-w-[350px] h-[450px] rounded-2xl relative overflow-hidden group cursor-pointer">
+                <img src="https://images.pexels.com/photos/256381/pexels-photo-256381.jpeg?auto=compress&cs=tinysrgb&w=800" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Engineering">
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6 w-full">
+                    <span class="text-xs font-bold text-primary uppercase tracking-wider mb-2 block">STEM • Engineering</span>
+                    <h3 class="text-2xl font-bold text-white mb-2">Bridge Builder</h3>
+                    <p class="text-gray-300 text-sm line-clamp-2 mb-4">Understand physics and structural integrity by building bridges in a physics sandbox.</p>
+                    <div class="flex items-center gap-2 text-sm text-white/80">
+                        <i class="fa-regular fa-clock"></i> 90 mins
+                        <span class="mx-2">•</span>
+                        <i class="fa-solid fa-user-group"></i> Grades 10-12
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="section-testimonials" class="py-24 bg-surface border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-display font-bold text-4xl text-center mb-16">Knowledge at Your Fingertips</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="p-8 rounded-2xl bg-background border border-white/5 relative">
+                    <i class="fa-solid fa-quote-left text-4xl text-white/10 absolute top-8 left-8"></i>
+                    <p class="text-lg text-gray-300 mb-8 relative z-10 pt-6">"VEDX transformed how we teach biology. The students aren't just looking at diagrams anymore; they are walking inside the cell. The engagement levels are off the charts."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?u=10" class="w-12 h-12 rounded-full border-2 border-primary" alt="User">
+                        <div>
+                            <h4 class="font-bold text-white">Dr. Sarah Jenkins</h4>
+                            <p class="text-sm text-gray-500">Head of Science, Westview Academy</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="p-8 rounded-2xl bg-background border border-white/5 relative">
+                    <i class="fa-solid fa-quote-left text-4xl text-white/10 absolute top-8 left-8"></i>
+                    <p class="text-lg text-gray-300 mb-8 relative z-10 pt-6">"The management platform is a lifesaver. We have 200 headsets and syncing them used to take days. With VEDX, it takes minutes. It just works."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?u=22" class="w-12 h-12 rounded-full border-2 border-secondary" alt="User">
+                        <div>
+                            <h4 class="font-bold text-white">Mark Thompson</h4>
+                            <p class="text-sm text-gray-500">IT Director, Lincoln School District</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="section-cta" class="py-32 relative overflow-hidden">
+        <!-- Background Glow -->
+        <div class="absolute inset-0 bg-gradient-to-b from-background via-primary/10 to-background"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/20 blur-[100px] rounded-full pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-4 text-center">
+            <h2 class="font-display font-bold text-5xl md:text-6xl mb-8 tracking-tight">Join the Movement</h2>
+            <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">Unlock the future of productivity and learning with VEDX. Remember, this journey is just getting started.</p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <button class="px-8 py-4 rounded-full bg-white text-black font-bold hover:bg-gray-200 transition-colors shadow-[0_0_20px_rgba(255,255,255,0.3)]">
+                    Get Started Now
+                </button>
+                <button class="px-8 py-4 rounded-full bg-black border border-white/20 text-white font-bold hover:bg-white/10 transition-colors flex items-center gap-2">
+                    <i class="fa-brands fa-slack"></i> Join Our Community
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer-main" class="bg-black border-t border-white/10 pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-bold text-xl">V</div>
+                        <span class="font-display font-bold text-xl">VEDX</span>
+                    </div>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                        The all-in-one platform for immersive learning management. Bridging the gap between hardware, software, and the classroom.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div>
+                    <h4 class="font-bold text-white mb-6">Product</h4>
+                    <ul class="space-y-4 text-sm text-gray-500">
+                        <li><a href="#" class="hover:text-primary transition-colors">Hardware Management</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Content Library</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">LMS Sync</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Analytics</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6">Resources</h4>
+                    <ul class="space-y-4 text-sm text-gray-500">
+                        <li><a href="#" class="hover:text-primary transition-colors">Documentation</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">API Reference</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Community</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Case Studies</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Help Center</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6">Company</h4>
+                    <ul class="space-y-4 text-sm text-gray-500">
+                        <li><a href="#" class="hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Careers</a> <span class="text-xs bg-primary/20 text-primary px-2 py-0.5 rounded ml-2">Hiring</span></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Blog</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Contact</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Partners</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-600 text-xs">© 2025 VEDX Inc. All rights reserved.</p>
+                <div class="flex gap-6 text-xs text-gray-600">
+                    <a href="#" class="hover:text-gray-400 transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-gray-400 transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-gray-400 transition-colors">Cookie Settings</a>
+                </div>
+                <div class="flex items-center gap-2 text-xs text-gray-600">
+                    <i class="fa-solid fa-heart text-red-500"></i>
+                    <span>Made with passion for education</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body></html>
+</body>
+</html>
