@@ -1,0 +1,3 @@
+## 2025-12-20 - [Accessibility and Keyboard Navigation Improvements]
+**Learning:** Using non-semantic elements like `div` for interactive components (e.g., logos) prevents keyboard accessibility and confuses screen readers. Additionally, missing `aria-label` and `title` on icon-only buttons makes them inaccessible and less intuitive for mouse users.
+**Action:** Always convert interactive non-semantic elements to appropriate tags like `<a>` or `<button>`. Ensure icon-only elements have both `aria-label` for screen readers and `title` for hover tooltips. Implement `focus-visible` ring styles to provide clear visual feedback for keyboard users while maintaining a clean UI for others.
