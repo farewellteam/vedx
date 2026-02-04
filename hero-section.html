@@ -148,9 +148,19 @@
                               linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
             mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
         }
+
+        /* Keyboard Focus States */
+        *:focus-visible {
+            outline: 2px solid #5B4DFF !important;
+            outline-offset: 2px !important;
+        }
     </style>
 </head>
 <body class="bg-background text-white antialiased selection:bg-primary selection:text-white overflow-x-hidden">
+    <!-- Skip to Content -->
+    <a href="#section-hero" class="fixed -top-20 left-6 z-[100] px-6 py-3 bg-[#5B4DFF] text-white font-bold rounded-xl shadow-2xl outline-none ring-4 ring-white/20 transition-all duration-300 focus:top-6">
+        Skip to content
+    </a>
 
     <!-- Header -->
     <header id="header-main" class="fixed top-0 w-full z-50 transition-all duration-300">
@@ -158,12 +168,12 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
             <div class="flex justify-between items-center h-20">
                 <!-- Logo -->
-                <div class="flex items-center gap-2 cursor-pointer group">
+                <a href="#section-hero" class="flex items-center gap-2 cursor-pointer group" aria-label="VEDX Home" title="Go to VEDX Home">
                     <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-bold text-xl shadow-[0_0_15px_rgba(91,77,255,0.5)] group-hover:shadow-[0_0_25px_rgba(91,77,255,0.8)] transition-all duration-300">
                         V
                     </div>
                     <span class="font-display font-bold text-xl tracking-tight">VEDX</span>
-                </div>
+                </a>
 
                 <!-- Desktop Nav -->
                 <nav class="hidden md:flex items-center gap-8">
@@ -183,7 +193,7 @@
                 </div>
 
                 <!-- Mobile Menu Button -->
-                <button class="md:hidden p-2 text-gray-300 hover:text-white">
+                <button aria-label="Open menu" title="Open menu" class="md:hidden p-2 text-gray-300 hover:text-white">
                     <i class="fa-solid fa-bars text-xl"></i>
                 </button>
             </div>
@@ -648,17 +658,17 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
                 <!-- Brand -->
                 <div>
-                    <div class="flex items-center gap-2 mb-6">
-                        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-bold text-xl">V</div>
+                    <a href="#section-hero" class="flex items-center gap-2 mb-6 cursor-pointer group" aria-label="VEDX Home" title="Go to VEDX Home">
+                        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-bold text-xl group-hover:shadow-[0_0_15px_rgba(91,77,255,0.5)] transition-all duration-300">V</div>
                         <span class="font-display font-bold text-xl">VEDX</span>
-                    </div>
+                    </a>
                     <p class="text-gray-500 text-sm leading-relaxed mb-6">
                         The all-in-one platform for immersive learning management. Bridging the gap between hardware, software, and the classroom.
                     </p>
                     <div class="flex gap-4">
-                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-twitter"></i></a>
-                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" aria-label="Twitter" title="Twitter" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn" title="LinkedIn" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="GitHub" title="GitHub" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-github"></i></a>
                     </div>
                 </div>
 

@@ -1,0 +1,3 @@
+## 2025-05-14 - Skip to Content and Global Focus Patterns
+**Learning:** For immersive landing pages with heavy visual content (like background videos), keyboard users often experience "navigation fatigue" before reaching the main CTA. A "Skip to Content" link that transitions into view provides a clear, delightful way to bypass this. Additionally, applying a global `*:focus-visible` rule with `!important` ensures consistent accessibility indicators even when components have complex or conflicting inline styles.
+**Action:** Always include a skip link in large landing pages and consider a global focus-visible reset to guarantee accessibility visibility across all interactive elements.
