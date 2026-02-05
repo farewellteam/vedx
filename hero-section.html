@@ -148,9 +148,36 @@
                               linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
             mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
         }
+
+        /* Accessibility: Focus Indicators */
+        *:focus-visible {
+            outline: 2px solid #5B4DFF !important;
+            outline-offset: 4px !important;
+        }
+
+        /* Accessibility: Skip to Content */
+        .skip-link {
+            position: fixed;
+            top: -5rem;
+            left: 1.5rem;
+            z-index: 100;
+            background: #5B4DFF;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            transition: top 0.3s ease;
+            box-shadow: 0 10px 15px -3px rgba(91, 77, 255, 0.4);
+        }
+        .skip-link:focus {
+            top: 1.5rem;
+            outline: 2px solid white;
+            outline-offset: 2px;
+        }
     </style>
 </head>
 <body class="bg-background text-white antialiased selection:bg-primary selection:text-white overflow-x-hidden">
+    <a href="#section-hero" class="skip-link">Skip to content</a>
 
     <!-- Header -->
     <header id="header-main" class="fixed top-0 w-full z-50 transition-all duration-300">
@@ -158,12 +185,12 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
             <div class="flex justify-between items-center h-20">
                 <!-- Logo -->
-                <div class="flex items-center gap-2 cursor-pointer group">
+                <a href="#" class="flex items-center gap-2 group focus-visible:outline-none">
                     <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-bold text-xl shadow-[0_0_15px_rgba(91,77,255,0.5)] group-hover:shadow-[0_0_25px_rgba(91,77,255,0.8)] transition-all duration-300">
                         V
                     </div>
                     <span class="font-display font-bold text-xl tracking-tight">VEDX</span>
-                </div>
+                </a>
 
                 <!-- Desktop Nav -->
                 <nav class="hidden md:flex items-center gap-8">
@@ -183,7 +210,7 @@
                 </div>
 
                 <!-- Mobile Menu Button -->
-                <button class="md:hidden p-2 text-gray-300 hover:text-white">
+                <button type="button" aria-label="Open menu" title="Open menu" class="md:hidden p-2 text-gray-300 hover:text-white">
                     <i class="fa-solid fa-bars text-xl"></i>
                 </button>
             </div>
@@ -196,7 +223,7 @@
         <div class="absolute inset-0 bg-background z-0">
             <!-- Simulated Video Background with Image & Overlay -->
             <div class="absolute inset-0 opacity-40 mix-blend-overlay">
-                <video autoplay muted loop playsinline class="w-full h-full object-cover scale-110" style="animation-duration: 10s;">
+                <video aria-hidden="true" autoplay muted loop playsinline class="w-full h-full object-cover scale-110" style="animation-duration: 10s;">
                     <source src="Cinematic_bright_tracking_202512201431_h0go6.mp4" type="video/mp4">
                     <!-- Fallback image for browsers that don't support video -->
                     <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1600" 
@@ -290,7 +317,7 @@
                             </div>
                             <!-- Graph Area (now showing demo video) -->
                             <div class="h-48 rounded-lg bg-black/20 border border-white/5 relative overflow-hidden">
-                                <video class="absolute inset-0 w-full h-full object-cover" autoplay muted loop playsinline>
+                                <video aria-hidden="true" class="absolute inset-0 w-full h-full object-cover" autoplay muted loop playsinline>
                                     <source src="A_medium_closeup_202512201431_batwk.mp4" type="video/mp4">
                                 </video>
                             </div>
@@ -656,9 +683,9 @@
                         The all-in-one platform for immersive learning management. Bridging the gap between hardware, software, and the classroom.
                     </p>
                     <div class="flex gap-4">
-                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-twitter"></i></a>
-                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" aria-label="Follow us on Twitter" title="Follow us on Twitter" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="Follow us on LinkedIn" title="Follow us on LinkedIn" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Follow us on GitHub" title="Follow us on GitHub" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-white/10 hover:text-white transition-colors"><i class="fa-brands fa-github"></i></a>
                     </div>
                 </div>
 

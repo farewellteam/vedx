@@ -1,0 +1,3 @@
+## 2026-02-05 - Global Accessibility Pass for Complex Landing Pages
+**Learning:** In a complex landing page with many interactive elements and potential style conflicts, a global `:focus-visible` rule with `!important` is a high-impact, low-effort way to ensure keyboard navigation is visible without individual refactoring. Additionally, 'Skip to Content' links and ARIA labels for icon-only buttons are foundational UX wins that significantly improve screen reader and keyboard accessibility with minimal code footprint.
+**Action:** Always check for basic accessibility foundations (Skip links, ARIA labels, focus states, semantic HTML) as the first step in any UX audit, as these provide the highest ROI for micro-UX improvements.
